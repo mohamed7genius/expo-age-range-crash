@@ -8,7 +8,11 @@
     "scheme": "expoagerangecrash",
     "userInterfaceStyle": "automatic",
     "ios": {
-      "icon": "./assets/expo.icon"
+      "icon": "./assets/expo.icon",
+      "entitlements": {
+        "com.apple.developer.declared-age-range": true
+      },
+      "bundleIdentifier": "com.mohamed7genius.expoagerangecrash"
     },
     "android": {
       "adaptiveIcon": {
@@ -17,7 +21,8 @@
         "backgroundImage": "./assets/images/android-icon-background.png",
         "monochromeImage": "./assets/images/android-icon-monochrome.png"
       },
-      "predictiveBackGestureEnabled": false
+      "predictiveBackGestureEnabled": false,
+      "package": "com.mohamed7genius.expoagerangecrash"
     },
     "web": {
       "output": "static",
